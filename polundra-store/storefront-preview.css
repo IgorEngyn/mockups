@@ -51,3 +51,7 @@
 .preview-mastercard::before{left:0;background:#eb001b}
 .preview-mastercard::after{right:0;background:#f79e1b;opacity:.97}
 @media(max-width:820px){.preview-native-header .preview-wordmark{font-size:clamp(13px,4.1vw,22px)}.preview-footer-brand .preview-wordmark{font-size:clamp(16px,5vw,25px)}}
+.preview-native-header .preview-catalog{position:static}
+.preview-native-header .preview-catalog .preview-catalog-panel{width:min(570px,100%);grid-template-columns:repeat(2,minmax(0,1fr))}
+.preview-footer-brand .preview-wordmark{font-size:clamp(15px,1.8vw,32px);letter-spacing:.07em}
+@media(max-width:820px){.preview-footer-brand .preview-wordmark{font-size:clamp(15px,4.2vw,23px)}}
