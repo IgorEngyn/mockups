@@ -2,6 +2,9 @@
   const uk = document.documentElement.lang === 'uk';
   const msg = (ua,ru) => uk ? ua : ru;
   const catalog = document.querySelector('.preview-catalog');
+  catalog?.addEventListener('toggle', () => {
+    if (catalog.open) catalog.querySelector('.preview-catalog-panel')?.scrollTo(0, 0);
+  });
   document.addEventListener('click', event => {
     if (catalog?.open && !catalog.contains(event.target)) catalog.open = false;
   });
