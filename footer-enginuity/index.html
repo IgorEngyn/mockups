@@ -118,7 +118,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .region:not(.region-wide) .city-grid{grid-template-columns:1fr}
 .city-entry{min-width:0;padding:4px 0 7px;border-bottom:1px solid var(--soft)}
 .city-title{display:block;color:var(--ink);font-weight:600;font-size:14px;line-height:1.35;overflow-wrap:anywhere}
-.city-services{display:flex;flex-wrap:wrap;gap:0 12px;padding-top:1px}
+.city-services{display:block;padding-top:1px}
 .region .city-services a,.region .city-grid-seo a{display:inline-flex;align-items:center;color:var(--text);font-size:13px;line-height:1.35;padding:5px 0;min-height:30px;overflow-wrap:anywhere}
 .region .city-services a:hover,.region .city-grid-seo a:hover{color:var(--primary)}
 .region .city-services a:focus-visible,.region .city-grid-seo a:focus-visible,.region summary:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
@@ -127,7 +127,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .city-grid-seo{gap:0 18px}
 .city-grid-seo a{width:100%}
 @media(max-width:1100px){.city-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:760px){.city-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.region .location-cities{padding:10px 14px 14px}.city-services{display:flex;gap:0 10px}.region .city-services a,.region .city-grid-seo a{font-size:14px;min-height:38px;padding:7px 0}.city-title{font-size:15px}.city-section-caption{margin-top:12px}.city-grid-seo{gap:0 12px}}
+@media(max-width:760px){.city-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.region .location-cities{padding:10px 14px 14px}.city-services{display:block}.region .city-services a,.region .city-grid-seo a{font-size:14px;min-height:38px;padding:7px 0}.city-title{font-size:15px}.city-section-caption{margin-top:12px}.city-grid-seo{gap:0 12px}}
 @media(max-width:340px){.city-grid{grid-template-columns:1fr}}
 
 
