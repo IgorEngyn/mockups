@@ -130,6 +130,18 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @media(max-width:760px){.city-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.region .location-cities{padding:10px 14px 14px}.city-services{display:flex;gap:0 10px}.region .city-services a,.region .city-grid-seo a{font-size:14px;min-height:38px;padding:7px 0}.city-title{font-size:15px}.city-section-caption{margin-top:12px}.city-grid-seo{gap:0 12px}}
 @media(max-width:340px){.city-grid{grid-template-columns:1fr}}
 
+
+/* Compact mobile service lists; existing parent/child hierarchy and anchors are unchanged. */
+@media(max-width:760px){
+.footer-services .group-content:not(#footer-service-2)>.linklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;align-items:start}
+.footer-services .marketing-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px;align-items:start}
+.footer-services .marketing-col{min-width:0;padding:0}
+.footer-services .marketing-col:last-child{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px;align-items:start}
+.footer-services .marketing-col:last-child .subgroup{margin-bottom:6px}
+.footer-services .marketing-columns .subheading{font-size:14px;overflow-wrap:anywhere}
+.footer-services .linklist a{overflow-wrap:anywhere;line-height:1.35}
+.footer-services .childlist{padding-left:7px}
+}
 </style></head>
 <body>
 <footer class="site-footer"><div class="wrap">
