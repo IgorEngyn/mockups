@@ -11,7 +11,7 @@
 const ru=new URLSearchParams(location.search).get('lang')==='ru'; const R=(a,b)=>ru?b:a;const base='https://polundra-store.com',prefix=ru?'/ru':'',abs=p=>base+prefix+p;document.documentElement.lang=ru?'ru':'uk';const loc=abs('/cholovichi-krossivki/filter/h_1_kolir=4/');const title=R('Чоловічі кросівки – Колір: чорні','Мужские кроссовки – Цвет: чёрные');
 const dest=p=>abs(p),set=(id,html)=>document.getElementById(id).innerHTML=html;const link=(p,t)=>'<a href="'+dest(p)+'">'+t+'</a>';
 document.title=title+' — '+R('купити за найкращою ціною в','купить по лучшей цене в')+' POLUNDRA STORE (prototype)';
-document.getElementById('langSwitch').textContent=ru?'UA':'RU';document.getElementById('langSwitch').href=ru?'?lang=uk':'?lang=ru';document.getElementById('logo').href=abs('/');document.getElementById('searchHref').href=abs('/search/');
+document.getElementById('langSwitch').textContent=ru?'UA':'RU';document.getElementById('langSwitch').href=ru?'?lang=uk':'?lang=ru';document.getElementById('logo').href=abs('/');document.getElementById('searchHref').href=abs('/search/');document.getElementById('searchHref').setAttribute('aria-label',R('Пошук','Поиск'));document.querySelector('.basket').setAttribute('aria-label',R('Кошик','Корзина'));
 set('notice',R('Макет реалізації: зразок SEO-блоків на поточному фільтрі. Не діючий магазин.','Макет реализации: пример SEO-блоков на текущем фильтре. Не действующий магазин.'));
 set('crumb',link('/',R('Головна','Главная'))+' › '+link('/cholovichi-krossivki/',R('Чоловічі кросівки','Мужские кроссовки'))+' › '+R('Колір: чорні','Цвет: чёрные'));
 set('h1',title);
